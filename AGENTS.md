@@ -145,6 +145,11 @@ Template keys must match the page type's backend module name exactly. Widget key
 
 Full explanations, annotated examples, and walkthroughs: **[Astro Architecture Guide](https://docs.apostrophecms.org/guide/astro-essentials-overview.html?utm_source=astro-starter&utm_medium=claude-file&utm_campaign=architecture-guide)**
 
+## Skills
+
+- Before writing or reviewing AI guidance (`guidance`, `aiWhen`, `aiHow`), read `.agents/skills/apostrophe-ai-guidance/SKILL.md`.
+- Before branding the site, or changing Global Styles or widget styles, read `.agents/skills/apostrophe-branding/SKILL.md`.
+
 ## Team Conventions
 
 <!-- Add your team's own conventions below. Keep entries as facts, file paths and rules. -->
